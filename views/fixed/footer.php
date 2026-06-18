@@ -17,7 +17,7 @@
         <div class="d-flex justify-content-center gap-3">
             <a href="index.php?page=autor" class="text-white-50 text-decoration-none hover-white">O Autoru</a>
             <span class="text-muted">|</span>
-            <a href="dokumentacija.pdf" target="_blank" class="text-white-50 text-decoration-none hover-white">Dokumentacija (PDF)</a>
+            <a href="documentation.pdf" target="_blank" class="text-white-50 text-decoration-none hover-white">Dokumentacija (PDF)</a>
         </div>
     </div>
 </footer>
